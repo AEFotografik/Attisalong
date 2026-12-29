@@ -99,7 +99,16 @@ button { font: inherit; cursor: pointer; }
   background: var(--accent-hover);
 }
 
-.menu-toggle { display: none; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 12px; font-weight: 700; padding: 8px 14px; border-radius: 4px; }
+.menu-toggle {
+  display: none;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 4px;
+}
 
 /* Hero */
 .hero {
@@ -227,7 +236,11 @@ h3 { font-size: 24px; margin-bottom: 16px; }
 }
 
 /* Hitta hit (Brunnshög-upplägg) */
-.visit-section { background: var(--accent); color: var(--surface); }
+.visit-section {
+  background: var(--accent);
+  color: var(--surface);
+  padding: 85px 6vw;
+}
 .visit-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 48px; align-items: center; }
 .visit-info .eyebrow { color: #D1DCE8; }
 .visit-info h2 { font-size: clamp(38px, 4.6vw, 58px); line-height: 1.02; margin: 0 0 22px; }
@@ -270,6 +283,7 @@ h3 { font-size: 24px; margin-bottom: 16px; }
   .nav-cta { text-align: center; margin-top: 8px; }
   .hero { padding: 60px 5vw; }
   .section { padding: 55px 5vw; }
+  .visit-section { padding: 55px 5vw; }
   .visit-grid { grid-template-columns: 1fr; gap: 30px; }
   .visit-map, .visit-map iframe { min-height: 300px; height: 300px; }
   .footer-top { flex-direction: column; gap: 20px; }
