@@ -11,13 +11,17 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="announcement">VÄLKOMMEN TILL ATTISALONG I BRUNNSHÖG · 20 % RABATT FÖR STUDENTER OCH PENSIONÄRER</div>
+  
   <header class="site-header">
     <a class="brand" href="#top">Attisalong<span>Brunnshög · Lund</span></a>
+    <button class="menu-toggle" aria-label="Öppna meny" aria-expanded="false">Meny</button>
     <nav class="nav" aria-label="Huvudmeny">
-      <a href="#tjanster">Tjänster</a>
-      <a href="#oppettider">Öppettider</a>
+      <a href="#tjanster">Tjänster & Priser</a>
+      <a href="#galleri">Inspiration</a>
+      <a href="#oppettider">Hitta hit</a>
       <a href="#kontakt">Kontakt</a>
-      <a class="btn btn-primary" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Boka tid</a>
+      <a class="nav-cta" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Boka tid</a>
     </nav>
   </header>
 
@@ -28,8 +32,8 @@
         <h1>Hår, färg och behandlingar i Brunnshög.</h1>
         <p class="lead">Boka din tid direkt via Bokadirekt. Vi erbjuder klippning, färgning, balayage, styling, ansiktsbehandling, sockervax och fransförlängning.</p>
         <div class="actions">
-          <a class="btn btn-primary" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Boka via Bokadirekt</a>
-          <a class="btn btn-ghost" href="#tjanster">Se prisexempel</a>
+          <a class="btn btn-primary" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Boka tid på Bokadirekt</a>
+          <a class="btn btn-ghost" href="#tjanster">Se priser</a>
         </div>
       </div>
     </section>
@@ -38,12 +42,12 @@
       <div class="section-head">
         <div>
           <p class="eyebrow">Urval från Bokadirekt</p>
-          <h2>Prisexempel &amp; behandlingar</h2>
+          <h2>Tjänster &amp; priser</h2>
         </div>
-        <a class="btn btn-outline" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Hela prislistan</a>
+        <a class="btn btn-outline" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Se hela prislistan på Bokadirekt</a>
       </div>
 
-      <p class="note">20 % rabatt på klippning gäller utvalda alternativ för studenter och pensionärer. Slutpris och tillval bekräftas vid bokning.</p>
+      <p class="note">20 % rabatt på klippning gäller för studenter och pensionärer. Slutpris och tidsåtgång bekräftas vid bokning.</p>
 
       <div class="price-grid">
         <article class="price-card">
@@ -65,7 +69,7 @@
             <li><span>Face frame slingor (50 min)</span><strong>Från 1 000 kr</strong></li>
             <li><span>Färgning / kort hår (60 min)</span><strong>Från 1 400 kr</strong></li>
             <li><span>Slingor &amp; balayage / kort hår</span><strong>Från 1 800 kr</strong></li>
-            <li><span>Slingor &amp; balayage / extra tjockt</span><strong>3 500 kr</strong></li>
+            <li><span>Slingor &amp; balayage / extra tjockt</span><strong>Från 3 500 kr</strong></li>
           </ul>
           <a class="btn btn-small" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Boka färg</a>
         </article>
@@ -96,34 +100,96 @@
       </div>
     </section>
 
-    <section class="section section-alt" id="oppettider">
-      <div class="info-grid">
+    <section class="section section-alt" id="galleri">
+      <div class="section-head">
         <div>
-          <p class="eyebrow">Besök salongen</p>
-          <h2>Öppettider &amp; adress</h2>
-          <dl class="hours">
-            <div><dt>Måndag – Lördag</dt><dd>10:00 – 18:00</dd></div>
-            <div><dt>Söndag</dt><dd>Stängt</dd></div>
-          </dl>
-          <p class="address">Brunnshögsgatan 47, 224 82 Lund</p>
-          <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&query=Brunnsh%C3%B6gsgatan+47%2C+224+82+Lund" target="_blank" rel="noopener">Öppna karta</a>
+          <p class="eyebrow">Resultat &amp; inspiration</p>
+          <h2>Arbeten från salongen</h2>
         </div>
+        <a class="btn btn-outline" href="https://www.instagram.com/attisalong_lund/" target="_blank" rel="noopener">Följ på Instagram</a>
+      </div>
+      
+      <div class="gallery-grid">
+        <article class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="assets/hair-1.jpg" alt="Klippning och styling">
+          </div>
+          <div class="gallery-meta">
+            <h4>Klippning &amp; Styling</h4>
+            <p>Form och volym anpassat efter kundens önskemål.</p>
+          </div>
+        </article>
+        <article class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="assets/hair-2.jpg" alt="Balayage och färgning">
+          </div>
+          <div class="gallery-meta">
+            <h4>Balayage &amp; Slingor</h4>
+            <p>Naturliga färgövergångar och lyster.</p>
+          </div>
+        </article>
+        <article class="gallery-item">
+          <div class="gallery-img-wrap">
+            <img src="assets/hair-3.jpg" alt="Uppsättning och brudstyling">
+          </div>
+          <div class="gallery-meta">
+            <h4>Brud &amp; Feststyling</h4>
+            <p>Skräddarsydda uppsättningar och styling inför stora tillfällen.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-        <div class="contact-box" id="kontakt">
-          <p class="eyebrow">Direktkontakt</p>
-          <h2>Frågor inför bokning</h2>
-          <p>Telefon: <a href="tel:0793007687">079-300 76 87</a></p>
-          <p>E-post: <a href="mailto:atefejan1356@gmail.com">atefejan1356@gmail.com</a></p>
-          <p>Instagram: <a href="https://www.instagram.com/attisalong_lund/" target="_blank" rel="noopener">@attisalong_lund</a></p>
-          <a class="btn btn-outline" href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Gå till Bokadirekt</a>
+    <section class="visit-section section-pad" id="oppettider">
+      <div class="visit-grid">
+        <div class="visit-info">
+          <p class="eyebrow">DU HITTAR OSS HÄR</p>
+          <h2>Besök oss i Lund</h2>
+          <ul class="visit-meta">
+            <li>Brunnshögsgatan 47, 224 82 Lund</li>
+            <li><a href="tel:0793007687">079-300 76 87</a></li>
+            <li><a href="mailto:atefejan1356@gmail.com">atefejan1356@gmail.com</a></li>
+          </ul>
+          <div class="visit-hours-block">
+            <h3>Öppettider</h3>
+            <dl class="visit-hours">
+              <div><dt>Måndag – Lördag</dt><dd>10.00 – 18.00</dd></div>
+              <div><dt>Söndag</dt><dd>Stängt</dd></div>
+            </dl>
+          </div>
+          <a class="button button-white" href="https://www.google.com/maps/dir/?api=1&destination=Brunnsh%C3%B6gsgatan+47%2C+224+82+Lund" target="_blank" rel="noopener">Öppna vägbeskrivning</a>
+        </div>
+        <div class="visit-map">
+          <iframe
+            title="Karta till Attisalong på Brunnshögsgatan 47 i Lund"
+            src="https://www.google.com/maps?q=Brunnsh%C3%B6gsgatan%2047%2C%20224%2082%20Lund&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <span>Attisalong · Brunnshögsgatan 47, Lund</span>
-    <a href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Bokadirekt</a>
+    <div class="footer-top">
+      <div class="brand brand-light">
+        Attisalong
+        <span>Brunnshög · Lund</span>
+      </div>
+      <p>Klippning, färg, vaxning och skönhet.<br>Brunnshögsgatan 47, Lund.</p>
+      <div class="footer-links">
+        <a href="#tjanster">Tjänster</a>
+        <a href="#galleri">Inspiration</a>
+        <a href="#oppettider">Öppettider</a>
+        <a href="https://www.bokadirekt.se/places/attisalong-55763" target="_blank" rel="noopener">Bokadirekt</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Brunnshögsgatan 47, 224 82 Lund</span>
+      <span>Tel: 079-300 76 87</span>
+      <span><a href="https://www.instagram.com/attisalong_lund/" target="_blank" rel="noopener">Instagram</a></span>
+      <span>© Attisalong</span>
+    </div>
   </footer>
 </body>
 </html>
